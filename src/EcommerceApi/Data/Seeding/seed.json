@@ -1,0 +1,15 @@
+{
+  "categories": [
+    { "name": "Electronics" },
+    { "name": "Books" },
+    { "name": "Clothing" }
+  ],
+  "products": [
+    { "name": "Laptop", "price": 25000, "category": "Electronics" },
+    { "name": "Phone", "price": 12000, "category": "Electronics" },
+    { "name": "Headphones", "price": 1500, "category": "Electronics" },
+    { "name": "C# in Depth", "price": 900, "category": "Books" },
+    { "name": "Clean Code", "price": 750, "category": "Books" },
+    { "name": "Hoodie", "price": 600, "category": "Clothing" }
+  ]
+}
